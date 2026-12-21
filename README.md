@@ -30,17 +30,16 @@
 ---
 
 ### 📌 Pinned Episodes (Featured Repos)
-*(Replace `YOUR-SWIGGY-REPO` and `YOUR-MOOD-TO-MOCHA-REPO` with your exact repo names once uploaded)*
 
 <div align="center">
   <a href="https://github.com/shansabari/Streampulse">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=Streampulse&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
   </a>
-  <a href="https://github.com/shansabari/YOUR-SWIGGY-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=YOUR-SWIGGY-REPO&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
+  <a href="https://github.com/shansabari/swiggy-data-warehouse">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=swiggy-data-warehouse&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
   </a>
-  <a href="https://github.com/shansabari/YOUR-MOOD-TO-MOCHA-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=YOUR-MOOD-TO-MOCHA-REPO&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
+  <a href="https://github.com/shansabari/mood-to-mocha">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=mood-to-mocha&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
   </a>
 </div>
 
