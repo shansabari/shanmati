@@ -14,9 +14,6 @@
     <a href="mailto:shanmatishre27@gmail.com">
       <img src="https://img.shields.io/badge/+_EMAIL_ME-1F1F1F?style=for-the-badge&logo=gmail&logoColor=FFFFFF" />
     </a>
-    <a href="https://shansabari.github.io/shanmati/">
-      <img src="https://img.shields.io/badge/WATCH_PORTFOLIO-E50914?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
-    </a>
   </p>
 </div>
 
@@ -28,4 +25,41 @@
 | :--- | :--- | :--- | :--- |
 | **E01** | **[Swiggy Data Warehouse](#)** | `50K+ Rows` | `Python` • `PostgreSQL` • `Star Schema` |
 | **E02** | **[StreamPulse](https://github.com/shansabari/Streampulse)** | `8.8K+ Titles` | `MySQL` • `Pandas` • `Window Functions` |
-| **E03** | **[Mood-to-Mocha](#)** | `Lakehouse` | `Python OOP` • `Delta Lake` • `Power BI
+| **E03** | **[Mood-to-Mocha](#)** | `Lakehouse` | `Python OOP` • `Delta Lake` • `Power BI` |
+
+---
+
+### 📌 Pinned Episodes (Featured Repos)
+*(Replace `YOUR-SWIGGY-REPO` and `YOUR-MOOD-TO-MOCHA-REPO` with your exact repo names once uploaded)*
+
+<div align="center">
+  <a href="https://github.com/shansabari/Streampulse">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=Streampulse&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
+  </a>
+  <a href="https://github.com/shansabari/YOUR-SWIGGY-REPO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=YOUR-SWIGGY-REPO&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
+  </a>
+  <a href="https://github.com/shansabari/YOUR-MOOD-TO-MOCHA-REPO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shansabari&repo=YOUR-MOOD-TO-MOCHA-REPO&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
+  </a>
+</div>
+
+---
+
+### 🎞️ Cast & Crew (Tools)
+
+![Python](https://img.shields.io/badge/Python-E50914?style=flat-square&logo=python&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-141414?style=flat-square&logo=postgresql&logoColor=E50914)
+![MySQL](https://img.shields.io/badge/MySQL-141414?style=flat-square&logo=mysql&logoColor=FFFFFF)
+![Apache Spark](https://img.shields.io/badge/Spark-141414?style=flat-square&logo=apachespark&logoColor=E50914)
+![Power BI](https://img.shields.io/badge/Power_BI-141414?style=flat-square&logo=powerbi&logoColor=FFFFFF)
+![AWS](https://img.shields.io/badge/AWS-141414?style=flat-square&logo=amazonaws&logoColor=E50914)
+
+---
+
+### 📈 Viewer Analytics
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shansabari&show_icons=true&bg_color=141414&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=262626" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shansabari&layout=compact&bg_color=141414&title_color=E50914&text_color=FFFFFF&border_color=262626" />
+</div>
