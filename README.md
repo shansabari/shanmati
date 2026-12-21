@@ -1,7 +1,6 @@
 <!-- Custom Header Banner (Upload banner.png to the root of your shansabari repo) -->
 <p align="center">
-  <img src="<img width="2172" height="724" alt="banner png" src="https://github.com/user-attachments/assets/19c9359e-b78a-4dcd-ad10-cfcf00bca5a6" />
-" alt="Shanmati Originals Banner" width="100%" />
+  <img src="banner.png"/>
 </p>
 
 <div align="center">
